@@ -1,6 +1,6 @@
 # Hey there 👋, I'm Alex! 
 
-I'm a 3rd year CS student at SFU 🍁, Developer Analyst Co-op student at Powerex ⚡, and Software Developer at SFU Robot Soccer ⚽. 
+I'm a 4th year CS student at SFU 🍁, Developer Analyst Co-op student at Powerex ⚡, and Software Developer at SFU Robot Soccer ⚽. 
 
 I'm very interested in Full-Stack 💻, AI/ML 🤖, DevOps 🔁, and QA 🔎. 
 
